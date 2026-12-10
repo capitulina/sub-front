@@ -1,6 +1,6 @@
-const API_URL = "http://localhost:8080/tarefa";
+const API_URL = "http://localhost:8080/evento";
 
-const campos = ["titulo", "descricao", "prioridade", "email"];
+const campos = ["titulo", "descricao", "data", "local","email"];
 
 const lista = document.getElementById("lista");
 const formulario = document.getElementById("formulario");
